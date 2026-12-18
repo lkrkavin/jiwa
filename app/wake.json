@@ -28,7 +28,13 @@
   "hi ah roo",
   "hello aru",
   "okay aru",
-  "ok aru"
+  "ok aru",
+  "hey jarvis",
+  "hello jarvis",
+  "hi jarvis",
+  "okay jarvis",
+  "ok jarvis",
+  "jarvis"
  ],
  "commands": {
   "open notepad": [
